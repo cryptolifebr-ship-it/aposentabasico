@@ -1,0 +1,124 @@
+# ===================================
+# GITIGNORE - AposentaCrypto Landing Page
+# ===================================
+
+# Arquivos do Sistema Operacional
+# ===================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Arquivos de Backup
+# ===================================
+*.bak
+*.backup
+*.tmp
+*.temp
+*~
+
+# Logs
+# ===================================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependências (se adicionar Node.js no futuro)
+# ===================================
+node_modules/
+bower_components/
+vendor/
+
+# IDEs e Editores
+# ===================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Arquivos de Build (se adicionar build process)
+# ===================================
+dist/
+build/
+*.min.js
+*.min.css
+
+# Arquivos de Configuração Local
+# ===================================
+.env
+.env.local
+.env.production
+config.local.js
+
+# Arquivos Temporários de Desenvolvimento
+# ===================================
+*.cache
+.cache/
+.sass-cache/
+
+# Arquivos de Teste
+# ===================================
+test/
+tests/
+coverage/
+*.test.js
+*.spec.js
+
+# Documentação Temporária
+# ===================================
+TODO.md
+NOTES.md
+DRAFT.md
+
+# Arquivos Grandes (imagens, vídeos)
+# ===================================
+# Descomente se tiver arquivos grandes
+# *.mp4
+# *.mov
+# *.avi
+# *.psd
+# *.ai
+
+# Pastas de Assets Originais (antes da otimização)
+# ===================================
+/images/originals/
+/videos/raw/
+
+# Arquivos Sensíveis (NÃO commitar!)
+# ===================================
+# Chaves de API, senhas, etc
+secrets.js
+api-keys.txt
+credentials.json
+
+# FTP/Deploy
+# ===================================
+.ftpconfig
+.deployignore
+deploy.sh
+
+# Analytics e Tracking
+# ===================================
+# (se armazenar localmente)
+analytics/
+tracking/
+
+# ===================================
+# MANTER VERSIONADO
+# ===================================
+# !index.html
+# !css/
+# !js/
+# !README.md
+# !GUIA_PUBLICACAO.md
+# !MELHORIAS_FUTURAS.md
+# !SNIPPETS.md
+# !RESUMO_PROJETO.md
